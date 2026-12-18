@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Anniversary, Love</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Playfair+Display:wght@500;700&family=Sacramento&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="petals"></div>
+
+<!-- 1. Envelope -->
+<section class="screen active" id="s-envelope">
+  <h1 class="script big" id="envTitle"></h1>
+  <div class="envelope" id="envelope" role="button" aria-label="Open envelope">
+    <div class="flap"></div>
+    <div class="seal">❦</div>
+  </div>
+  <p class="hint">tap the envelope for the surprise…</p>
+</section>
+
+<!-- 2. Intro splash -->
+<section class="screen" id="s-intro">
+  <div class="intro-bg" id="introBg"></div>
+  <h1 class="serif huge">HAPPY ANNIVERSARY</h1>
+  <p class="script red" id="introSub"></p>
+  <button class="link" data-go="s-gifts">Continue</button>
+</section>
+
+<!-- 3. Gifts -->
+<section class="screen" id="s-gifts">
+  <h2 class="script big">Gifts for you</h2>
+  <div class="gifts">
+    <button class="gift" data-go="s-message"><span class="ico">💌</span><small>Message</small></button>
+    <button class="gift" data-go="s-memories"><span class="ico">🧸</span><small>Memories</small></button>
+    <button class="gift" data-go="s-flowers"><span class="ico">💐</span><small>Flowers</small></button>
+  </div>
+</section>
+
+<!-- 4. Message -->
+<section class="screen scroll" id="s-message">
+  <div class="polaroids" id="msgPolaroids"></div>
+  <p class="script mid" id="msgGreeting"></p>
+  <div class="letter-plain" id="msgBody"></div>
+  <button class="link" data-go="s-gifts">Back</button>
+</section>
+
+<!-- 5. Memories collage -->
+<section class="screen" id="s-memories">
+  <div class="float-wrap" id="floatWrap"></div>
+  <svg class="dash" viewBox="0 0 300 200" preserveAspectRatio="none"><path d="M40 160 C 20 60, 160 40, 150 120 S 200 190, 170 100" /></svg>
+  <button class="link bottom" data-go="s-story">Next</button>
+</section>
+
+<!-- 6. Memories story -->
+<section class="screen scroll" id="s-story">
+  <h2 class="script big">Memories Made With You</h2>
+  <div class="card with-strip">
+    <div class="strip" id="strip"></div>
+    <div class="card-text" id="storyText"></div>
+  </div>
+  <div class="row">
+    <button class="link" data-go="s-gifts">Back</button>
+  </div>
+</section>
+
+<!-- 7. Flowers -->
+<section class="screen" id="s-flowers">
+  <div class="card gingham">
+    <div class="card-text" id="flowerText"></div>
+    <div class="bouquet" id="bouquet">💐</div>
+  </div>
+  <button class="vinyl" data-go="s-song"><span>Click Here</span></button>
+</section>
+
+<!-- 8. Song -->
+<section class="screen" id="s-song">
+  <h2 class="script big">Song for you</h2>
+  <div class="song-wrap">
+    <div class="yt"><iframe id="ytFrame" title="Song for you" allow="autoplay; encrypted-media" allowfullscreen></iframe></div>
+    <div class="song-photos" id="songPhotos"></div>
+  </div>
+  <button class="link" data-go="s-final">Next</button>
+</section>
+
+<!-- 9. Final -->
+<section class="screen scroll" id="s-final">
+  <div class="letter-plain" id="finalBody"></div>
+  <button class="link" data-go="s-gifts">Back</button>
+</section>
+
+<div id="lightbox"><img alt=""><p></p></div>
+
+<script src="script.js"></script>
+</body>
+</html>
